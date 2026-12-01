@@ -3148,5 +3148,71 @@
     "reason": "Ranks 8, 9 and 11 in the BM content ideas list (US): black belt timeline, tuition and contracts, glossary of terms, written from primary sources checked 22 Nov 2026; contractor rule now has a publication date",
     "expectedImpact": "US impressions and clicks on how long to get a black belt, martial arts pricing, class price and kyu/dan/stripes term queries",
     "expectedTimeline": "4-8 weeks"
+  },
+  {
+    "date": "2026-11-28",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "content",
+    "description": "PR #152 (not yet merged): added /features/pupil-import/ and /features/lesson-reminders/; new scheduling sections (any start time, block time, calendar link, search); corrected reminder-timing, import, vehicle-log and reports claims across ~25 pages to match the app",
+    "reason": "Site was out of date against the app in both directions after November releases and removals",
+    "expectedImpact": "Rankings for import/switch and lesson reminder queries; fewer inaccurate claims in AI answers",
+    "expectedTimeline": "2-4 weeks after merge"
+  },
+  {
+    "date": "2026-11-29",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "conversion",
+    "description": "Real Trustpilot review quotes (verbatim, 5-star, attributed) live again on homepage, pricing, about and get-started (PR 146 merged; an earlier hand deploy had been overwritten)",
+    "reason": "Live site was showing no social proof",
+    "expectedImpact": "Higher visitor-to-signup rate",
+    "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-11-29",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "conversion",
+    "description": "Homepage: Trustpilot quote in hero, three acted skits row (replaces At a glance stats bar), founder video section, quotes moved beside DVSA progress and AI briefing sections, Eva quote added (PR 153)",
+    "reason": "Homepage had no people and no proof near the signup field",
+    "expectedImpact": "Higher homepage visitor-to-signup rate",
+    "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-11-29",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "conversion",
+    "description": "Trustpilot quotes added to both Google Ads landers and 12 comparison pages (hero quote plus reviews block); founder video on About; clip_play and clip_complete GA4 events on site videos (PR 155)",
+    "reason": "Paid and high-intent pages showed no reviews; no measurement of video plays",
+    "expectedImpact": "Higher signup rate from ad and comparison traffic; data on which clips get played",
+    "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-12-01",
+    "sites": [
+      "beltmanager.com"
+    ],
+    "category": "content",
+    "description": "PR #72: wrong facts fixed. BeltManager prices £29/£49/£79 -> $29/$49/$79 in /blog/best-martial-arts-software/ and /blog/gym-management-software-comparison/; tag pages 'from £29' -> $29; blog sidebar 'BeltManager is free' -> 'Free for up to 25 students'; FAQ answers (already in FAQPage schema) now shown on the page for those two posts and /blog/karate-belt-order-complete-guide/ (4 posts changed 21-22 Nov held until 21 Dec)",
+    "reason": "1 Dec 2026 audit section G: £ prices on US-served pages, an unqualified free claim, and FAQ schema not visible on the page (against Google's FAQ rules)",
+    "expectedImpact": "Accurate prices for US readers and AI assistants; schema compliant; FAQ text can answer long AI-style queries",
+    "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-12-01",
+    "sites": [
+      "beltmanager.com"
+    ],
+    "category": "content",
+    "description": "PR #73: competitor prices in /blog/best-martial-arts-software/ and /blog/gym-management-software-comparison/ re-checked on vendor pages 1 Dec 2026: Spark ~$249 flat -> $199 after 8-week trial (unsupported add-on claims removed); Gymdesk tiers 101-150 $150 / 151-250 $200 with Gymdesk Payments; Clubworx grading add-on only on two larger plans; Zen Planner 'from'; 'Verified July 2026' -> December 1, 2026 (incl. meta descriptions)",
+    "reason": "Stale competitor facts (Spark's own page showed $199 on 1 Dec); John OK'd the re-check 1 Dec 2026",
+    "expectedImpact": "Trustworthy figures in the two most-shown US articles (3,793 US impressions in 30 days); fresher 'verified' date",
+    "expectedTimeline": "2-4 weeks"
   }
 ]
