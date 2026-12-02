@@ -3214,5 +3214,38 @@
     "reason": "Stale competitor facts (Spark's own page showed $199 on 1 Dec); John OK'd the re-check 1 Dec 2026",
     "expectedImpact": "Trustworthy figures in the two most-shown US articles (3,793 US impressions in 30 days); fresher 'verified' date",
     "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-12-02",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "content",
+    "description": "New page /become-a-driving-instructor/standards-check/ (marking sheet, grades, trigger checker)",
+    "reason": "GSC #10 for 'adi standards check form' with no page answering it",
+    "expectedImpact": "Top 10 for 'adi standards check form' and 'standards check marking sheet'",
+    "expectedTimeline": "4-8 weeks"
+  },
+  {
+    "date": "2026-12-02",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "content",
+    "description": "New page /become-a-driving-instructor/trainee-licence/ (trainee driving instructor licence)",
+    "reason": "Licence queries (#42 on the hub) had no dedicated page",
+    "expectedImpact": "Impressions and clicks on trainee licence, PDI and ADI 21T queries",
+    "expectedTimeline": "4-8 weeks"
+  },
+  {
+    "date": "2026-12-02",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "content",
+    "description": "New page /become-a-driving-instructor/pass-plus-instructor/",
+    "reason": "'how to become a pass plus instructor' at #66 with no dedicated page",
+    "expectedImpact": "Impressions on Pass Plus instructor queries",
+    "expectedTimeline": "4-8 weeks"
   }
 ]
