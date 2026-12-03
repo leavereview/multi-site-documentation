@@ -3327,5 +3327,16 @@
     "reason": "11 of 22 signups since 21 Oct were recorded with only driveschoolpro.com as source",
     "expectedImpact": "Signups attributable to an entry page and an external source",
     "expectedTimeline": "1-2 weeks"
+  },
+  {
+    "date": "2026-12-03",
+    "sites": [
+      "beltmanager.com"
+    ],
+    "category": "conversion",
+    "description": "BM visual refresh live (beltmanager.com PR #74): new design across the site; home, 13 money/compare pages restyled with US app screens and loops recaptured with the app's US dates fix (#611), photo bands and belt ladders; 10 blog posts got new hero images and alt text",
+    "reason": "Make the site look like the product and show US-format app screens before the 21 Dec 2026 US relaunch",
+    "expectedImpact": "Higher trial sign-up rate from US visitors; engagement on money pages; watch US clicks/positions per page for any drop after the redesign",
+    "expectedTimeline": "4-8 weeks"
   }
 ]
