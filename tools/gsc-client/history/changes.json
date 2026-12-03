@@ -3294,5 +3294,38 @@
     "reason": "Trust signal (who is behind the product) after the 20 Nov team-only rewrite",
     "expectedImpact": "About page and brand trust; no direct click change expected",
     "expectedTimeline": "4-8 weeks"
+  },
+  {
+    "date": "2026-12-03",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "content",
+    "description": "PR #181 live: 3 new trainee guide pages (/become-a-driving-instructor/adi-test-dates/, /failed-adi-part-3/, /2-year-rule/ with deadline calculator) using opt-in rich design + trainee sign-up cards (/signup?trainee=1); bottom CTA on all existing guide pages corrected (removed wrong 'no trainee-only plan' text, fixed invisible secondary button)",
+    "reason": "Answer frequent trainee questions from UK instructor Facebook groups (test waits, part 3 fails, 2-year rule); CTA fix corrects a wrong fact since free-for-trainees plan launched 12 Nov",
+    "expectedImpact": "Impressions/clicks for ADI test dates, failed part 3, 2-year rule queries; trainee sign-ups from guide pages",
+    "expectedTimeline": "4-8 weeks"
+  },
+  {
+    "date": "2026-12-03",
+    "sites": [
+      "beltmanager.com"
+    ],
+    "category": "schema",
+    "description": "About: personal LinkedIn removed; founder sameAs is the Companies House officer record (PR #76)",
+    "reason": "John asked to keep the sites separate from his employer (matches DSP #180)",
+    "expectedImpact": "None expected",
+    "expectedTimeline": "n/a"
+  },
+  {
+    "date": "2026-12-03",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "analytics",
+    "description": "Signup links and hero form send the visit's entry page (dsp_entry) and the entry referrer; stored in sessionStorage only after Accept All; privacy policy line added (PR #185)",
+    "reason": "11 of 22 signups since 21 Oct were recorded with only driveschoolpro.com as source",
+    "expectedImpact": "Signups attributable to an entry page and an external source",
+    "expectedTimeline": "1-2 weeks"
   }
 ]
