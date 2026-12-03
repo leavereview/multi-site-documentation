@@ -3247,5 +3247,52 @@
     "reason": "'how to become a pass plus instructor' at #66 with no dedicated page",
     "expectedImpact": "Impressions on Pass Plus instructor queries",
     "expectedTimeline": "4-8 weeks"
+  },
+  {
+    "date": "2026-12-03",
+    "sites": [
+      "petcare.software",
+      "mytattoo.software"
+    ],
+    "category": "content",
+    "description": "Removed UKRI employment entry from About page career section",
+    "reason": "John asked to remove references to his employer",
+    "expectedImpact": "None expected",
+    "expectedTimeline": "n/a"
+  },
+  {
+    "date": "2026-12-03",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "content",
+    "description": "Removed UKRI employment entry from About page career section (PR #179)",
+    "reason": "John asked to remove references to his employer",
+    "expectedImpact": "None expected",
+    "expectedTimeline": "n/a"
+  },
+  {
+    "date": "2026-12-03",
+    "sites": [
+      "driveschoolpro.com",
+      "petcare.software",
+      "mytattoo.software"
+    ],
+    "category": "schema",
+    "description": "Person schema sameAs: personal LinkedIn replaced with Companies House officer record; visible personal LinkedIn links removed (About, blog byline, footers)",
+    "reason": "John asked to separate the sites from his employer",
+    "expectedImpact": "Neutral; keeps a verifiable identity signal for E-E-A-T",
+    "expectedTimeline": "n/a"
+  },
+  {
+    "date": "2026-12-03",
+    "sites": [
+      "beltmanager.com"
+    ],
+    "category": "schema",
+    "description": "About: founder section + Person schema (#founder); blog team bylines as Organization in schema (PR #75)",
+    "reason": "Trust signal (who is behind the product) after the 20 Nov team-only rewrite",
+    "expectedImpact": "About page and brand trust; no direct click change expected",
+    "expectedTimeline": "4-8 weeks"
   }
 ]
