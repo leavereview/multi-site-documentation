@@ -48,6 +48,8 @@ The sites' GitHub "Deploy to Server" workflows are **disabled** (30 Oct 2026): t
 
 **Exception — beltmanager.com (since 30 Nov 2026):** its `deploy.yml` was rebuilt and deploys on **every push to `main`** (and Mondays 09:00 UTC), with the key in a main-only `production` environment (see `beltmanager.com/DEPLOYMENT.md`). Merging a BeltManager PR deploys the live site, so merge only after John's OK. `./deploy.sh beltmanager.com` is the fallback.
 
+**Exception — driveschoolpro.com (the `mydriveschool.software` folder, repo `Driveschoolpro.com`):** its `Deploy to Server` workflow also deploys on **every push to `main`** (key in a main-only environment since 30 Nov 2026; checked 3 Dec 2026, 29 successful main deploys since 19 Nov). Merging a DSP PR deploys the live site, so merge only after John's yes. `./deploy.sh mydriveschool.software` is the fallback.
+
 ### Build fix (if build fails)
 ```bash
 rm -rf node_modules dist .astro && npm install && npm run build
