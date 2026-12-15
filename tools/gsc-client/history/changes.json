@@ -3360,5 +3360,27 @@
     "reason": "US relaunch 21 Dec 2026: the UK-format demo made the product look British to US visitors",
     "expectedImpact": "More demo plays and trial sign-ups from US homepage visitors (PostHog demo-video-play, placement hero-us)",
     "expectedTimeline": "4-8 weeks"
+  },
+  {
+    "date": "2026-12-07",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "content",
+    "description": "Google Business Profile: new description, 8 service descriptions (removed WhatsApp reminders claim), 2 products, new logo; 6 photos and a new cover (confirmed live on Maps)",
+    "reason": "Listing was stale and claimed a feature that is not live",
+    "expectedImpact": "Brand-search panel accuracy; GBP views and website clicks",
+    "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-12-14",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "content",
+    "description": "Fact fix on 20 pages (PR #218): free slot offers, test dates/results and expenses are live; facts page 'Not available yet' list corrected. Also removed Freshworks (Freshdesk) from the sub-processor list and privacy notice (PR #219)",
+    "reason": "Site copy said live features were missing or coming soon; Freshdesk was closed on 29 Nov",
+    "expectedImpact": "Accurate claims for AI answers and comparison sites; no ranking change expected",
+    "expectedTimeline": "2-4 weeks"
   }
 ]
