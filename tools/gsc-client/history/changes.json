@@ -3503,5 +3503,16 @@
     "reason": "John's phone walk 21 Dec 2026: clips unclear, sections ran together, and Safari 27.3 Adaptive Dark Mode recoloured the site",
     "expectedImpact": "More phone sign-up starts from the homepage; judged on sign-ups, not rankings",
     "expectedTimeline": "4 weeks"
+  },
+  {
+    "date": "2026-12-21",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "conversion",
+    "description": "Homepage, phones only: first screen cut from 106 to 79 words (DVSA skills sentence, second half of the offer line and the Google hint hidden below 768 px; clip step 3 reads Booked). PR #249. Title, description and h1 unchanged",
+    "reason": "John asked if the first screen was an overload of text. Judged on sign-ups started from the homepage on phones, not rankings",
+    "expectedImpact": "More phone sign-up starts from the homepage hero",
+    "expectedTimeline": "2-4 weeks"
   }
 ]
