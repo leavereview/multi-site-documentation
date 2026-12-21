@@ -3382,5 +3382,71 @@
     "reason": "Site copy said live features were missing or coming soon; Freshdesk was closed on 29 Nov",
     "expectedImpact": "Accurate claims for AI answers and comparison sites; no ranking change expected",
     "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-12-18",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "conversion",
+    "description": "Site-wide design batch live (PR #229): slimmer cookie notice, Get started in the header from tablet width, phone sign-up bar, 44px tap targets, footer link lists fold under headings on phones, dsp_cta on sign-up links. Hidden noindex homepage preview at /preview/home/ (PR #230). Removed a Trustpilot quote no longer on the profile from /, /driving-instructor-software/, /driving-school-software-uk/ (PR #228).",
+    "reason": "Redesign step 1: sign-up button and offer reachable on a phone; footer was over 4 phone screens on every page",
+    "expectedImpact": "More sign-up clicks per visit on phones; every page's Search Console window restarts on 18 Dec 2026",
+    "expectedTimeline": "4-8 weeks"
+  },
+  {
+    "date": "2026-12-19",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "conversion",
+    "description": "School-name field now shows Google suggestions on the live site, and the Google Ads tag loads after Accept All (Driveschoolpro.com #234 plus places.googleapis.com added to the nginx Content-Security-Policy)",
+    "reason": "Live builds had no Maps key or Ads ID since the move to GitHub deploys (#233)",
+    "expectedImpact": "More sign-ups started with a school picked (signup_start has_place_id=true); remarketing audience starts to fill",
+    "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-12-21",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "links",
+    "description": "Four driving-test blog posts (junctions, parallel parking, bay parking, emergency stop) each gain one sentence linking to /tools/pass-card/ (Driveschoolpro.com #236)",
+    "reason": "The pass-card maker went live 9 Dec with no inbound links; the site build fails after 10 Jan 2027 without two",
+    "expectedImpact": "/tools/pass-card/ gets crawled and indexed; the four posts are free again from 18 Jan 2027",
+    "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-12-21",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "content",
+    "description": "/changelog/ gains a December 2026 entry: expenses, mileage log, tax-quarter totals and tax deadline reminders (Driveschoolpro.com #205). Went live early under the 21 Dec amendment to the 4-week rule: not a search experiment",
+    "reason": "The features have been live in the app since 4 and 12 Dec and the changelog did not mention them",
+    "expectedImpact": "None expected in search; the page is not aimed at a search term",
+    "expectedTimeline": "n/a"
+  },
+  {
+    "date": "2026-12-21",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "content",
+    "description": "21 Dec 2026 release: new homepage (#231); /driving-instructor-app/ title and best-app answer (#169); /driving-school-crm/ made the one CRM target, blog CRM section shortened (#193, #240); /free-driving-school-software/ free instructor app answer (#201); /switch/ links and guarantee FAQ on /pricing/ and the two switch pages (#237); My Drive Time title, h1 and FAQ on /compare/total-drive-vs-mydrivetime/ (#168); driving instructor tax section on the MTD post (#239)",
+    "reason": "John, 21 Dec 2026: put everything live now, ahead of the pages' 26 to 28 Dec free dates. Homepage is judged on sign-ups (5 a week by 30 Jan 2027)",
+    "expectedImpact": "Positions for driving instructor app, driving school crm, my drive time, driving instructor tax; homepage sign-ups",
+    "expectedTimeline": "4-8 weeks; each page free again 18 Jan 2027"
+  },
+  {
+    "date": "2026-12-21",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "content",
+    "description": "/become-a-driving-instructor/trainee-licence/ aimed at 'pdi' searches (Driveschoolpro.com #241): 'What is a PDI?' is its own section, PDI in the title, description, H1 and lead, two new FAQ questions, second link to /for-trainers/. Same PR fixes 375 px overflow on this page and /failed-adi-part-3/ (layout class, no content change)",
+    "reason": "Issues #214 and #224. John, 21 Dec 2026: merged on his word, 9 days ahead of the page's 30 Dec free date",
+    "expectedImpact": "Search Console clicks and position for PDI terms (baseline 20 Nov to 18 Dec: can a pdi advertise 14, apply for pdi badge 54, apply for pdi licence 61)",
+    "expectedTimeline": "4-8 weeks; page free again 18 Jan 2027"
   }
 ]
