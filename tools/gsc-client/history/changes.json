@@ -3514,5 +3514,16 @@
     "reason": "John asked if the first screen was an overload of text. Judged on sign-ups started from the homepage on phones, not rankings",
     "expectedImpact": "More phone sign-up starts from the homepage hero",
     "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-12-21",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "conversion",
+    "description": "Homepage: the solo-or-school tiles start sign-up (were links to /driving-instructor-software/ and /driving-school-management-software/, now a smaller 'See how it works' link in each tile). PR #250. Title, description and h1 unchanged",
+    "reason": "'I teach on my own' reads as an answer, so John expected sign-up after the tap. Judged on sign-ups with dsp_cta solo-tile or school-tile, not rankings",
+    "expectedImpact": "Sign-up starts from the two tiles",
+    "expectedTimeline": "2-4 weeks"
   }
 ]
