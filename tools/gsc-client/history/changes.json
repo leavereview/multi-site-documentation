@@ -3492,5 +3492,16 @@
     "reason": "The clip contradicted the text beside it",
     "expectedImpact": "Part of the homepage clip release (#246): more phone sign-up starts; judged on sign-ups, not rankings",
     "expectedTimeline": "4 weeks"
+  },
+  {
+    "date": "2026-12-21",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "conversion",
+    "description": "Homepage clarity pass (PR #248): app clips open on the whole phone screen with three numbered steps above them; section backgrounds, review cards and headings set apart; four feature labels added. Title, description, h1 and body copy unchanged. Every page: hidden color-scheme 'light only' tag, no visible change in normal light mode.",
+    "reason": "John's phone walk 21 Dec 2026: clips unclear, sections ran together, and Safari 27.3 Adaptive Dark Mode recoloured the site",
+    "expectedImpact": "More phone sign-up starts from the homepage; judged on sign-ups, not rankings",
+    "expectedTimeline": "4 weeks"
   }
 ]
