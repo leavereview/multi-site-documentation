@@ -3448,5 +3448,27 @@
     "reason": "Issues #214 and #224. John, 21 Dec 2026: merged on his word, 9 days ahead of the page's 30 Dec free date",
     "expectedImpact": "Search Console clicks and position for PDI terms (baseline 20 Nov to 18 Dec: can a pdi advertise 14, apply for pdi badge 54, apply for pdi licence 61)",
     "expectedTimeline": "4-8 weeks; page free again 18 Jan 2027"
+  },
+  {
+    "date": "2026-12-21",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "conversion",
+    "description": "Phone menu (below 768 px) rebuilt as one screen: Get started free and Log in first, then Features, Pricing, Software, Driving Skills, Blog, About, Contact, with the three long sections opening on tap. Was a flat list of 41 links, 2.9 screens tall. Desktop panel unchanged; every link still in the page. PR #243, live 21 Dec 2026.",
+    "reason": "Phone walk-through against Fresha: sign-up was the last of 41 menu items and Pricing the 36th. Site-wide, so it restarts every page's 4-week window for keyword changes.",
+    "expectedImpact": "More phone sign-up clicks from the menu (dsp_cta=nav). Judged on sign-ups, not rankings.",
+    "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-12-21",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "conversion",
+    "description": "Homepage: on phones a Trustpilot review and a 'Watch the 1-minute demo' button moved onto the first screen, under the sign-up button; new 'On your own, or running a school?' section with tiles to /driving-instructor-software/ and /driving-school-management-software/ (all sizes). Every page: the sticky phone sign-up bar also hides beside the footer's sign-up button. Title, description and h1 unchanged. PR #244, live 21 Dec 2026.",
+    "reason": "Phone walk-through against Fresha: first review and demo link were on the second screen, the solo or school choice on the eleventh. Restarts the homepage's 4-week window for keyword changes.",
+    "expectedImpact": "More phone sign-up starts from the homepage hero and more demo plays (clip_play). Judged on sign-ups, not rankings. Went live the same day as the new phone menu (PR #243), so read the two together.",
+    "expectedTimeline": "2-4 weeks"
   }
 ]
