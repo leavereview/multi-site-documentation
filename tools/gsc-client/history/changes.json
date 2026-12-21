@@ -3481,5 +3481,16 @@
     "reason": "John could not read the app in the clips on a phone; text was about 6 px high",
     "expectedImpact": "More phone sign-up starts from the homepage; judged on sign-ups, not rankings",
     "expectedTimeline": "4 weeks"
+  },
+  {
+    "date": "2026-12-21",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "conversion",
+    "description": "Homepage: lesson briefing clip re-recorded with a briefing Claude wrote (PR #247). The old clip showed the app's version without AI, labelled 'Based on your lesson notes', beside text that says 'Written by Claude'. No change to title, description, h1, body copy or alt text.",
+    "reason": "The clip contradicted the text beside it",
+    "expectedImpact": "Part of the homepage clip release (#246): more phone sign-up starts; judged on sign-ups, not rankings",
+    "expectedTimeline": "4 weeks"
   }
 ]
