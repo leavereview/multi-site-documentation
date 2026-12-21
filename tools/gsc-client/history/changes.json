@@ -3470,5 +3470,16 @@
     "reason": "Phone walk-through against Fresha: first review and demo link were on the second screen, the solo or school choice on the eleventh. Restarts the homepage's 4-week window for keyword changes.",
     "expectedImpact": "More phone sign-up starts from the homepage hero and more demo plays (clip_play). Judged on sign-ups, not rankings. Went live the same day as the new phone menu (PR #243), so read the two together.",
     "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-12-21",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "conversion",
+    "description": "Homepage: the 5 app clips are now full-width close-ups (358 px wide on phones, 480 px on desktop) instead of a whole phone screen at 200 px; lesson briefing clip re-recorded (PR #246). No change to title, description, h1 or body copy.",
+    "reason": "John could not read the app in the clips on a phone; text was about 6 px high",
+    "expectedImpact": "More phone sign-up starts from the homepage; judged on sign-ups, not rankings",
+    "expectedTimeline": "4 weeks"
   }
 ]
