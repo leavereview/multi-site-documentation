@@ -3558,5 +3558,16 @@
     "reason": "On an iPhone the YouTube embed needed more than one tap to start",
     "expectedImpact": "More demo plays on phones; no ranking change expected",
     "expectedTimeline": "n/a (fix)"
+  },
+  {
+    "date": "2026-12-22",
+    "sites": [
+      "beltmanager.com"
+    ],
+    "category": "technical",
+    "description": "/uk/ demo plays our own MP4 instead of a YouTube embed; site-wide header shows the menu button below 1024 px; 320 px sideways scroll fixed (PR #99). Text, titles, links and schema unchanged",
+    "reason": "The YouTube embed needed extra taps on an iPhone, and the header wrapped onto two lines on tablets",
+    "expectedImpact": "More demo plays on phones; no ranking change expected",
+    "expectedTimeline": "n/a (fix)"
   }
 ]
