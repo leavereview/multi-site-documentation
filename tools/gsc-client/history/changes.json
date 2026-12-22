@@ -3525,5 +3525,16 @@
     "reason": "'I teach on my own' reads as an answer, so John expected sign-up after the tap. Judged on sign-ups with dsp_cta solo-tile or school-tile, not rankings",
     "expectedImpact": "Sign-up starts from the two tiles",
     "expectedTimeline": "2-4 weeks"
+  },
+  {
+    "date": "2026-12-22",
+    "sites": [
+      "driveschoolpro.com"
+    ],
+    "category": "technical",
+    "description": "Homepage: play/pause button on the five looping app clips (PR #254). Text, links, title, description and h1 unchanged",
+    "reason": "Clips started by themselves with no way to stop them (WCAG 2.2.2). A fix, not a keyword change",
+    "expectedImpact": "Accessibility; no ranking change expected",
+    "expectedTimeline": "n/a (fix)"
   }
 ]
