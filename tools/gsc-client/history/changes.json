@@ -3529,6 +3529,17 @@
   {
     "date": "2026-12-22",
     "sites": [
+      "beltmanager.com"
+    ],
+    "category": "conversion",
+    "description": "Homepage shortened with app clips and school-size tiles; site-wide slim cookie notice, phone sign-up bar, one-screen menu, folding footer; sign-up button in the /pricing/ hero (PR #97)",
+    "reason": "driveschoolpro.com learnings: 8 of 9 pages had no sign-up button on a phone's first screen. Judged on sign-ups, not rankings; titles, h1s and links unchanged",
+    "expectedImpact": "Weekly sign-ups whose first page was the homepage",
+    "expectedTimeline": "Review 30 Jan 2027"
+  },
+  {
+    "date": "2026-12-22",
+    "sites": [
       "driveschoolpro.com"
     ],
     "category": "technical",
